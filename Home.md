@@ -1,4 +1,4 @@
 # 책다방
-- Use Case
+- [Use Case](https://github.com/f-lab-edu/bookcafe/wiki/Use-Case)
 - User Story
 - Unit Test
